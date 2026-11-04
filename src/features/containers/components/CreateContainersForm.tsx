@@ -94,6 +94,8 @@ export default function ContainersForm({register,errors,}: ContainerFormProps) {
             <option value="HC 48">HC 48 (Contenedor de Exportación)</option>
             <option value="HC 53">HC 53 (Furgón)</option>
             <option value="HC 40">HC 40 (Contenedor de Exportación)</option>
+            <option value="TM 10">TM 10 (Camion 10 toneladas)</option>
+            <option value="TM 5">TM 5 (Camion 5 toneladas)</option>
           </select>
         </div>
         {errors.type && <ErrorMessage>{errors.type.message}</ErrorMessage>}
