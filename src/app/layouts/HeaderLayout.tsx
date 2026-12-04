@@ -2,7 +2,7 @@ import {Menu,X,Bell, Settings,User,UserCircle,LogOut,ChevronRight,} from "lucide
 import { useState, useRef, useEffect } from "react";
 import {useAuth} from "@/hooks/useAuth"
 import {useGreetingGT} from "@/shared/helpers/useGreetingGT"
-import MundialMarquee from "@/app/layouts/WorldHeadlines";
+import ChristmasMarquee from "@/app/layouts/ChristmasHeadlines";
 
 type HeaderProps = {
   sidebarOpen: boolean;
@@ -77,7 +77,7 @@ export default function Header({sidebarOpen,setSidebarOpen,mobileMenuOpen,setMob
               {/* <p className="text-xl text-slate-400 font-medium">
                 ⭐“Cada día es una oportunidad para hacer las cosas mejor.”⭐
               </p> */}
-                <MundialMarquee />
+                <ChristmasMarquee />
             </div>
           </div>
         </div>
